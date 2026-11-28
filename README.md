@@ -3,15 +3,14 @@
 Only for Galaxy package `com.qrreaderscanner.app.gx`, content ID `000009370526`.
 The first APK wired to this endpoint is 1.0.3 / version code 4.
 
-Revision 1 stages the six public AdMob unit IDs supplied for this app while
-keeping advertising fully OFF. `iap_enabled` stays true. This repository
-contains no signing or service credentials.
+Revision 1 staged the six public AdMob unit IDs with advertising OFF.
+Revision 2 enables all six placements at the owner's explicit request.
+Version code 4 is required; its publication was not independently verified.
+`iap_enabled` stays true. This repository contains no signing or service credentials.
 
-Before enabling any production ads, confirm code 4 or later is live, verify
-that the listed units belong to manifest App ID `ca-app-pub-3289974964220873~4508962230`,
-review the public privacy disclosures, and obtain explicit activation approval.
-Then increment `config_revision`, set `ad_mode` to `production`, enable the
-global and approved-format switches, and set `production_ads_approved` true.
+For future configuration changes, verify the deployment, account-specific
+unit IDs, public disclosures and activation scope. Increment `config_revision`
+for each change. The App ID is `ca-app-pub-3289974964220873~4508962230`.
 Google AdMob readiness, consent, premium status and runtime placement gates are
 independent requirements. This file cannot verify ad fill or store approval.
 
